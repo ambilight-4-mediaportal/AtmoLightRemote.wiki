@@ -1,5 +1,5 @@
 To be able to control AtmoLight you first have to to enable the Remote API in the AtmoLight config under the General settings tab.
-Afterwards you will be control all the enabled AtmoLight devices you have setup and use the following functions:
+Afterwards you will be able to control all the AtmoLight devices you have setup and use the following functions:
 
 - Set static color
 - Change current effect (Live / GIF / AtmoWin specific ones)
