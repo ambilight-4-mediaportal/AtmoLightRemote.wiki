@@ -6,3 +6,7 @@ Afterwards you will be able to control all the AtmoLight devices you have setup 
 - Override AtmoLight completely using priorities
 
 When you enable priorities in the app you will override certain internal AtmoLight actions which at the moment means it will no longer change effects when you start / stop a video or close / minimize Mediaportal.
+
+Support / guide is available here:
+
+http://forum.team-mediaportal.com/threads/atmolight-remote.132467/
