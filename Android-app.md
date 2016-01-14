@@ -9,4 +9,4 @@ When you enable priorities in the app you will override certain internal AtmoLig
 
 Support / guide is available here:
 
-http://forum.team-mediaportal.com/threads/diy-atmoorb-a-hue-like-mood-lamp-based-on-particle-photon-with-neopixel-tutorial-added.131901/
+http://forum.team-mediaportal.com/threads/atmolight-remote.132467/
